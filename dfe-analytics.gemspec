@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
   # response parser still passes it (httparty/parser.rb). Remove this pin once
   # httparty stops passing :quirks_mode to JSON.parse.
   spec.add_dependency 'httparty', '~> 0.24'
-  spec.add_dependency 'json', '< 3'
+  spec.add_dependency 'json', '< 4'
   spec.add_dependency 'multi_xml', '~> 0.6.0'
   spec.add_dependency 'request_store_rails', '>= 2', '< 4'
 

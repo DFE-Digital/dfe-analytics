@@ -5,7 +5,7 @@ PATH
       google-cloud-bigquery (~> 1.38)
       googleauth (~> 1.17)
       httparty (~> 0.24)
-      json (< 3)
+      json (< 4)
       multi_xml (~> 0.6.0)
       request_store_rails (>= 2, < 4)
 
@@ -216,7 +216,7 @@ GEM
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
     jaro_winkler (1.6.0)
-    json (2.21.2)
+    json (3.2.0)
     json-schema (6.2.1)
       addressable (~> 2.8)
       bigdecimal (>= 3.1, < 5)
