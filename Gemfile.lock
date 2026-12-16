@@ -6,7 +6,7 @@ PATH
       googleauth (~> 1.17)
       httparty (~> 0.24)
       json (< 3)
-      multi_xml (~> 0.6.0)
+      multi_xml (>= 0.6, < 0.10)
       request_store_rails (>= 2, < 4)
 
 GEM
@@ -247,7 +247,8 @@ GEM
       drb (~> 2.0)
       prism (>= 1.5, < 3)
     multi_json (1.21.2)
-    multi_xml (0.6.0)
+    multi_xml (0.9.1)
+      bigdecimal (>= 3.1, < 5)
     mutex_m (0.2.0)
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
